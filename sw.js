@@ -116,7 +116,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Everything else (audio loops, CDN modules): cache-first.
+  // Everything else (the audio loops): cache-first.
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;

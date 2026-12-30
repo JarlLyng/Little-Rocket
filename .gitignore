@@ -15,3 +15,6 @@ node_modules/
 .claude/
 .vercel
 .env*.local
+
+# Text handed in to the private hub — never public, never committed.
+to-hub/
