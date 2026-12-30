@@ -423,8 +423,8 @@ anything that gets through can still be removed by hand:
 ### Offline / installable
 
 `sw.js` is a service worker that precaches the app shell (HTML, CSS, every JS
-module, the icon) and runtime-caches the Three.js CDN module and audio loops on
-first fetch, so a cold offline load works and the `manifest.json` install
+module including vendored Three.js, the icon) and runtime-caches the audio loops
+on first fetch, so a cold offline load works and the `manifest.json` install
 prompt has something to install. `/api/*` is never intercepted — the collective
 counter always hits the network. Bump the `CACHE` constant in `sw.js` whenever a
 shipped asset changes so old caches are purged on activate.
