@@ -6,9 +6,11 @@
  *
  *   minAU       — only once you've flown that far. The thresholds are set
  *                 against what people actually fly, not against the milestone
- *                 ladder: the farthest anyone has drifted is 491 AU, so the
- *                 deepest line sits at 450 and the rest well below. Gating one
- *                 at a light-year would be writing something nobody reads.
+ *                 ladder. Check `farthest_au` from /api/distance before you add
+ *                 or move one: gating a line above the record is writing
+ *                 something nobody reads. Don't trust a number written here
+ *                 either, the ceiling keeps moving (491 AU when these were
+ *                 first set, 1041 the following winter).
  *   afterNaming — only once you've actually named a world, so the line about
  *                 naming one lands the moment it's true rather than before.
  *
@@ -32,6 +34,7 @@ const SENTENCES = [
   { text: "The companion star burns blue. Sometimes it answers." },
   { text: "A planet without a name. You give it one. It will not remember.", afterNaming: true },
   { text: "The sun you left is a star like any other now.", minAU: 450 },
+  { text: "The last familiar star went out behind you. You did not notice when.", minAU: 900 },
   { text: "Keep flying. The dark is patient, and so are you." },
 ];
 

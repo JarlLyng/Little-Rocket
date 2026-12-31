@@ -303,7 +303,7 @@ A line can carry a gate, so the narration knows roughly where you are:
 
 Gates are re-checked every time a line is due, so one becomes available mid-flight the moment you cross its threshold. Ungated lines carry the opening on their own and the gated ones arrive later, which is what makes the dark feel like it noticed.
 
-Set thresholds against what people actually fly, not against the milestone ladder — the farthest anyone has drifted is under 500 AU, so the deepest line sits at 450. A line gated at a light-year is a line nobody reads. Keep at least one sentence ungated, or the story has nothing to show at distance zero.
+Set thresholds against what people actually fly, not against the milestone ladder. Read `farthest_au` from `/api/distance` before you add or move a gate: a line gated above the record is a line nobody reads. The ceiling moves, so don't take a number from this file either — it was 491 AU when the gates were first set and 1041 the following winter, which is why the deepest line now sits at 900. Keep at least one sentence ungated, or the story has nothing to show at distance zero.
 
 Keep lines short — they should be readable at a glance from the bottom of the screen while the player is steering.
 
